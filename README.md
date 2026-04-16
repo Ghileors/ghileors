@@ -40,3 +40,5 @@ Proven impact on performance optimization (30s faster builds, -35% bug rate), me
 ### Analytics
 
 <img width="400em" alt="Github Lnguages" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Ghileors&theme=radical&layout=compact" />
+
+[![wakatime](https://wakatime.com/badge/user/f38384ea-1193-4526-9379-c273c93f058f/project/ecc3dcf7-a380-4a56-93f0-c1a812d790bc.svg)](https://wakatime.com/badge/user/f38384ea-1193-4526-9379-c273c93f058f/project/ecc3dcf7-a380-4a56-93f0-c1a812d790bc)
