@@ -1,14 +1,3 @@
-## Hi everyone!
-
-### Brief information:
-
-Senior Frontend Engineer with experience in fintech, banking, and large-scale admin
-platforms.
-Expert in modern frontend ecosystems (React, TypeScript, Vite, Tailwind, shadcn) with strong architectural background in microfrontends and design systems.
-Proven impact on performance optimization (30s faster builds, -35% bug rate), mentoring, and delivery acceleration (+35%). Balanced 50/50 hands-on coding and leadership.
-
-<hr/>
-
 ### ⚡ Tech Stack
 
 <img align="left" alt="TypeScript" width="25px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" />
